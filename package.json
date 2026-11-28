@@ -1,0 +1,14 @@
+{
+  "name": "zone-aware-rollout-scheduler",
+  "version": "0.1.0",
+  "description": "Zone-aware replica scheduler with dependency-gated canary placement, incremental relaxation on label churn, dual recovery plans, and partitioned/rollback scenario verification.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node demo.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
